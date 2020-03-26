@@ -1,0 +1,1 @@
+# Handwritten Digit Recognizer (MNIST)\n\nSimple CNN for MNIST digit classification.\n
